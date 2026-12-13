@@ -32,6 +32,9 @@ require("lazy").setup({
   install = { colorscheme = { "habamax" } },
   -- automatically check for plugin updates
   checker = { enabled = true },
+  rocks = {
+    hererocks = true, -- Forces Lua 5.1 + LuaRocks installation for Neovim
+  },
 })
 
 -- require("bufferline").setup{}
